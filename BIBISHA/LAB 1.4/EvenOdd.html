@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Return function to check even or odd</title>
+</head>
+<body>
+  <h2 id="result"></h2>
+
+  <script>
+    function checkEvenOdd(num) {
+      if (num % 2 === 0) {
+        return num + " is even.";
+      } else {
+        return num + " is odd.";
+      }
+    }
+
+    // Get user input
+    let value = prompt("Enter a number:");
+    value = parseInt(value);
+
+    if (isNaN(value)) {
+      document.getElementById("result").innerHTML = "Please enter a valid number.";
+    } else {
+      let message = checkEvenOdd(value);
+      document.getElementById("result").innerHTML = message;
+    }
+  </script>
+</body>
+</html>

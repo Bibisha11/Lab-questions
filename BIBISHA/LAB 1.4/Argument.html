@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callback function</title>
+</head>
+<body>
+   <script>
+    function greet (Callback){
+        return Callback("Hello,"+"Phuwin!");
+    }
+    let message=greet(function(msg){
+        return msg;
+    });
+    document.write(message);
+   </script>
+</body>
+</html>

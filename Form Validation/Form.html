@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+</head>
+<body>
+    <form id="contactForm" onsubmit="return validateForm()">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <div id="nameError" style="color: red;">
+        </div>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br>
+        <div id="emailError" style="color: red;">
+        </div>
+        <br>
+        <input type="submit" value="submit">
+    </form>
+    <script>
+        function validateForm(){
+            clearErrorMessages();
+
+            var name=document.getElementById("name").value;
+            var email=document.getElementById("email").value;
+            var message= document.getElementById("messsage").value;
+
+            var isValid=true;
+            if (name===''){
+                displayErrorMessage('nameError','Name is required');
+                isValid=false;
+            }
+            if(email ===''){
+                displayErrorMessage('emailError','Emial is required');
+                isValid=false;
+            }
+            if(message ===''){
+                displayErrorMessage('messageError','Message is required');
+                isValid=false;
+            }
+            return isValid;
+        }
+
+        function clearErrorMessages(){
+            document.getElementById('nameError').innerHTML='';
+            document.getElementById('emailError').innerHTML='';
+            document.getElementById('messageError').innerHTML='';
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+   let person={
+    // firstName:'John',
+    // lastName:'Doe',
+    //     getFullName:function(){
+    //     return this.firstName +" "+ this.lastName;
+    // }
+    name: 'John',
+    age:30,
+    hobbies:['reading', 'music', 'sports'],
+    address:{
+        street:'123 Main St',
+        city: 'Queensland',
+        state:'CA',
+        zip:'123456'
+    },
+    sayHello:function(){
+        console.log('Hello, my name is ${this.name}.');
+    }
+};
+//    console.log(person.getFullName());
+
+   person.greet=function(){
+    console.log('greet function is added');
+   }
+   person.greet();
+
+   console.log(person['firstName']);
+   console.log(person['lastName']);
+
+   person.middleName='N';
+   console.log(person);
+   delete person.middleName;
+   console.log(person);
+   </script>
+</body>
+</html>

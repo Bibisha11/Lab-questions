@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Calculator</title>
+    
+  </head>
+  <body>
+    <table>
+      <tr>
+        <td colspan="3">
+          <input type="text" name="result" id="result" />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="<-"
+            class="button"
+            onclick="backFunction()"
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <input
+            type="button"
+            value="1"
+            class="button"
+            onclick="clickButton('1')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="2"
+            class="button"
+            onclick="clickButton('2')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="3"
+            class="button"
+            onclick="clickButton('3')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="+"
+            class="button"
+            onclick="clickButton('+')"
+          />
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          <input
+            type="button"
+            value="4"
+            class="button"
+            onclick="clickButton('4')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="5"
+            class="button"
+            onclick="clickButton('5')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="6"
+            class="button"
+            onclick="clickButton('6')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="-"
+            class="button"
+            onclick="clickButton('-')"
+          />
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          <input
+            type="button"
+            value="7"
+            class="button"
+            onclick="clickButton('7')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="8"
+            class="button"
+            onclick="clickButton('8')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="9"
+            class="button"
+            onclick="clickButton('9')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="%"
+            class="button"
+            onclick="clickButton('%')"
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <input
+            type="button"
+            value="0"
+            class="button"
+            onclick="clickButton('0')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="*"
+            class="button"
+            onclick="clickButton('*')"
+          />
+        </td>
+        <td>
+          <input
+            type="button"
+            value="C"
+            class="button"
+            onclick="clickButton('')"
+          />
+        </td>
+        <td>
+          <input type="button" value="=" class="button" onclick="total()" />
+        </td>
+      </tr>
+      <script>
+        function backFunction() {
+          document.getElementById("result").value = document
+            .getElementById("result")
+            .value.slice(0, -1);
+        }
+
+        function clickButton(value) {
+          document.getElementById("result").value += value;
+        }
+
+        function total() {
+          document.getElementById("result").value = eval(
+            document.getElementById("result").value
+          );
+        }
+      </script>
+    </table>
+  </body>
+</html>

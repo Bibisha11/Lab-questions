@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age</title>
+</head>
+<body>
+    <h2>People over 18</h2>
+    <p id="output"></p>
+    <script>
+        const people =[
+            {name:"Pochita",age:"12"},
+            {name:"Nezuko",age:"18"},
+            {name:"Hori",age:"20"},
+            {name:"Suzume",age:"19"},
+            {name:"Kaoruko",age:"22"}
+        ];
+
+        const adults =people.filter(person=>person.age >18)
+                            .map(person=>person.name);
+
+        document.getElementById("output").innerHTML="People over 18:"+ adults.join(",");
+
+    </script>
+</body>
+</html>

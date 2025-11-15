@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle an image</title>
+</head>
+<body>
+    <button id="toggleButton" style="background-color: blueviolet; color: aliceblue; border: 2px solid blueviolet; border-radius: 10%;">Toggle Image</button>
+    <br><br>    
+    <img id="myImage" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI-goorIF5YMwy2M7wAcDJgNy5KIvHkrOU-g&s" alt="Image" style="display: block;">
+    <script>
+        document.getElementById("toggleButton").addEventListener("click", function() {
+            let img = document.getElementById("myImage");
+            if (img.style.display === "none") {
+                img.style.display = "block";
+            } else {
+                img.style.display = "none";
+            }
+        })
+    </script>
+</body>
+</html>

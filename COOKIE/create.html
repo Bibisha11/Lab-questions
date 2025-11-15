@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Cookie Example</title>
+</head>
+<body>
+    <script>
+        document.cookie = "username=John";
+        document.cookie="username=Doe";
+        document.cookie="username=Pragya";
+        document.cookie = "username=John; expires=Thu, 18 Dec 2013 12:00:00 UTC; path=/";
+
+        let x=document.cookie;
+        console.log(x);
+    </script>
+</body>
+</html>

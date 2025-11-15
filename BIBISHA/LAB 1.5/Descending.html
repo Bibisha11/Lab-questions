@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The array in descending order</title>
+</head>
+<body>
+    <h2>Products Sorted by Price(Descending)</h2>
+    <p id="output"></p>
+    <script>
+        const products=[
+            {name:"Laptop",price:80000},
+            {name:"Smartphone",price:2500},
+            {name:"Tablet",price:30100},
+            {name:"Monitor",price:20000},
+            {name:"Keyboard",price:5000}
+        ];
+
+        products.sort((a,b)=>b.price-a.price);
+        const productList=products.map(p=> `${p.name}: $${p.price}`).join("<br>");
+        document.getElementById("output").innerHTML=productList;
+    </script>
+</body>
+</html>

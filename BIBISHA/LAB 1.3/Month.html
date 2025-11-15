@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If else to display month from month name</title>
+</head>
+<body>
+    <p>Enter the number of the month </p>
+    <p id="Month"></p>
+    <script>
+        let month=prompt("Enter month number (1-12):");
+        month=parseInt(month);
+        switch(month){
+            case 1:
+                document.getElementById("Month").innerHTML="January";
+                break;
+            case 2:
+                document.getElementById("Month").innerHTML="February";
+                break;
+            case 3:
+                document.getElementById("Month").innerHTML="March";
+                break;
+            case 4:
+                document.getElementById("Month").innerHTML="April";
+                break;
+            case 5:
+                document.getElementById("Month").innerHTML="May";
+                break;
+            case 6:
+                document.getElementById("Month").innerHTML="June";
+                break;
+            case 7:
+                document.getElementById("Month").innerHTML="July";
+                break;
+            case 8:
+                document.getElementById("Month").innerHTML="August";
+                break;
+            case 9:
+                document.getElementById("Month").innerHTML="September";
+                break;
+            case 10:
+                document.getElementById("Month").innerHTML="October";
+                break;
+            case 11:
+                document.getElementById("Month").innerHTML="November";
+                break;
+            case 12:
+                document.getElementById("Month").innerHTML="December";
+                break;
+            default:
+                document.getElementById("Month").innerHTML="Invalid month number";
+        }
+    </script>
+</body>
+</html>

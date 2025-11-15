@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="message">the onmouseover Event</h2>
+    <img src="https://i.pinimg.com/1200x/c4/eb/f3/c4ebf3bf2f0741d5df28293dccceb099.jpg" width="500" height="500" onmouseover="mouseOver()" onmouseout="mouseOut()">
+    <script>
+        function  mouseOver(){
+            document.getElementById("message").innerHTML="Mouse over detected!";
+             document.getElementById("message").style.color="blue";
+
+        }
+        function mouseOut(){
+            document.getElementById("message").innerHTML="Mouse out detected!";
+            document.getElementById("message").style.color="pink";
+
+        }
+    </script>
+</body>
+</html>

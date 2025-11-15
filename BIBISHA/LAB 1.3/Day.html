@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If else to display day from day number</title>
+</head>
+<body>
+    <p>Name of the month is:</p>
+    <p id="Month"></p>
+    <script>
+    let month;
+    month=prompt("Enter month number (1-12): ");
+    month=parseInt(month);
+    if(month===1){
+        document.getElementById("Month").innerHTML="January";   
+    }
+    else if(month===2){
+        document.getElementById("Month").innerHTML="February";   
+    }
+    else if(month===3){
+        document.getElementById("Month").innerHTML="March";   
+    }
+    else if(month===4){
+        document.getElementById("Month").innerHTML="April";   
+    }
+    else if(month===5){
+        document.getElementById("Month").innerHTML="May";   
+    }
+    else if(month===6){
+        document.getElementById("Month").innerHTML="June";   
+    }
+    else if(month===7){
+        document.getElementById("Month").innerHTML="July";   
+    }
+    else if(month===8){
+        document.getElementById("Month").innerHTML="August";   
+    }
+    else if(month===9){
+        document.getElementById("Month").innerHTML="September";   
+    }
+    else if(month===10){
+        document.getElementById("Month").innerHTML="October";   
+    }
+    else if(month===11){
+        document.getElementById("Month").innerHTML="November";   
+    }
+    else if(month===12){
+        document.getElementById("Month").innerHTML="December";   
+    }
+    else{
+        document.getElementById("Month").innerHTML="Invalid month number";   
+    }
+    </script>
+</body>
+</html>

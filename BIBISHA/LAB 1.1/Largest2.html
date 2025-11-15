@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Largest of three numbers</title>
+</head>
+<body>
+    <script>
+        function largestNumber(num1,num2,num3){
+            if(num1>num2 && num1>num3){
+                document.write(num1+" is a largest number ");
+            }
+            else if(num2>num1 &&num2>num3){
+                document.write(num2+" is a largest number ");
+            }
+            else{
+                document.write(num3+" is a largest number ");
+            }
+        }
+        largestNumber(4,7,10);
+    </script>
+</body>
+</html>

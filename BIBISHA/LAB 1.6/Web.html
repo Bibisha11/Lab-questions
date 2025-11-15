@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display date and time in webpage</title>
+</head>
+<body>
+     <p>Click the button to show current date and time</p>
+    <p id="output"></p>
+    <button onclick="showoDateTime()">Show Date and Time</button>
+    <script>
+        function showoDateTime(){
+            let now=new Date();
+            let dateTime=now.toLocaleString();
+            document.getElementById("output").innerHTML="Current Date and Time:"+dateTime;
+
+        }
+    </script>
+</body>
+</html>

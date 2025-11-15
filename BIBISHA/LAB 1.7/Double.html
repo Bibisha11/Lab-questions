@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click and double click event</title>
+</head>
+<body>
+    <p id="demo">Click to receive a suprise.</p>
+    <script>
+        let timer;
+        function handleClick() {
+            timer = setTimeout(function() {
+                alert("You clicked the page");
+            }, 300);
+        }
+
+        function handleDoubleClick() {
+            clearTimeout(timer);
+            alert("You double clicked the page");
+        }
+
+        document.getElementById("demo").addEventListener("click", handleClick);
+        document.getElementById("demo").addEventListener("dblclick", handleDoubleClick);
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return function to calculate sum</title>
+</head>
+<body>
+    <script>
+        let num1 = prompt("Enter first number:");
+        num1 = parseInt(num1);
+        let num2 = prompt("Enter second number:");
+        num2 = parseInt(num2);
+
+        // Outer function returning another function
+        function sum(a) {
+            return function(b) {
+                return a + b;
+            }
+        }
+
+        let result = sum(num1); // result is now a function that expects 'b'
+
+        // ✅ Corrected this line using template literals:
+        document.write(`The sum of ${num1} and ${num2} is: ${result(num2)}`);
+    </script>
+</body>
+</html>

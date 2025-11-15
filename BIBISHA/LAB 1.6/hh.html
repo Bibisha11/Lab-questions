@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Create a web page that displays the current date and time when a button is clicked  -->
+    <h2>Current date and time</h2>
+    <button onclick="showdate()">Click me</button>
+    <p id="date"></p> 
+    <script>
+        function showdate(){
+            
+            let currentdate= new Date();
+            document.getElementById("date").innerHTML= currentdate;
+        }
+    </script>
+</body>
+</html>

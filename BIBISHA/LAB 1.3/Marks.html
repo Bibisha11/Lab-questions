@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let marks;
+        marks = prompt("Enter the Marks that you had obtain");
+        marks = parseInt(marks);
+
+        console.log(marks);
+        console.log(typeof marks);
+
+        let obtain_marks;
+
+        switch(true){
+
+         case (marks>=90 && marks<=100):
+         obtain_marks = 'A+';
+         break;
+
+         case (marks>=80 && marks <90):
+            obtain_marks ='A';
+            break;
+
+        case (marks>=70 && marks<80):
+             obtain_marks = 'B+';
+             break;
+
+        case (marks >= 60 && marks <70):
+            obtain_marks = 'B';
+            break;
+
+        case(marks<59):
+        obtain_marks ='You have failed your exam';
+        break;
+
+        default:
+            obtain_marks = 'Invalid marks' ;
+        }
+        alert (obtain_marks);
+    </script>
+</body>
+</html>

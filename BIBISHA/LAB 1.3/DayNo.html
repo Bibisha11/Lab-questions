@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch case to display day from day number</title>
+</head>
+<body>
+    <p>Day is:</p>
+    <p id="Day"></p>
+    <script>
+        let day =prompt("Enter day number (1-7):");
+        day=parseInt(day);
+        if(day===1){
+            document.getElementById("Day").innerHTML="Sunday";
+        }
+        else if(day===2){
+            document.getElementById("Day").innerHTML="Monday";
+        }
+        else if(day===3){
+            document.getElementById("Day").innerHTML="Tuesday";
+        }
+        else if(day===4){
+            document.getElementById("Day").innerHTML="Wednesday";
+        }
+        else if(day===5){
+            document.getElementById("Day").innerHTML="Thursday";
+        }
+        else if(day===6){
+            document.getElementById("Day").innerHTML="Friday";
+        }
+        else if(day===7){
+            document.getElementById("Day").innerHTML="Saturday";
+        }
+        else{
+            document.getElementById("Day").innerHTML="Invalid day number";
+        }   
+    </script>
+</body>
+</html>

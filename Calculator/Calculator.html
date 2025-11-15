@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button {
+            border: 1.5px solid black;
+            width: 90px;
+            padding: 30px 60px;
+            font-size: 50px;
+            ;
+            align-items: center;
+            text-align: center;
+            background-color: rgb(131, 181, 241);
+            border-radius: 50px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        }
+
+        .button:hover {
+            cursor: pointer;
+            background-color: blue;
+        }
+
+        #result {
+            height: 80px;
+            width: 96%;
+            border: 1.5px solid black;
+            ;
+            font-size: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <table>
+            <tr>
+                <td colspan="3">
+                    <input type="text" name="result" id="result" />
+                </td>
+                <td>
+                    <input type="button" value="<-" class="button" onclick="backFunction()" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                    <input type="button" value="C" class="button"
+                        onclick="document.getElementById('result').value=''" />
+
+                </td>
+                <td>
+                    <input type="button" value="()" class="button" onclick="clickButton('()')"/>
+                </td>
+                <td>
+                    <input type="button" value="%" class="button"
+                        onclick="clickButton('%')" />
+                </td>
+                <td>
+                    <input type="button" value="/" class="button"
+                        onclick="clickButton('/')" />
+                </td>
+            </tr>
+            <tr>
+                <!-- <td>
+                    <input type="button" value="1" class="button"
+                        onclick="document.getElementById('result').value +='1'" />
+                </td> -->
+                <td>
+                    <input type="button" value="7" class="button" onclick="clickButton('7')" />
+                </td>
+                <td>
+                    <input type="button" value="8" class="button"
+                        onclick="clickButton('8')" />
+                        
+                </td>
+                <td>
+                    <input type="button" value="9" class="button"
+                        onclick="clickButton('9')" />
+                </td>
+                <td>
+                    <input type="button" value="*" class="button"
+                        onclick="clickButton('*')" />
+
+                </td>
+                </tr>
+                <tr>
+                <td>
+                    <input type="button" value="6" class="button"
+                        onclick="clickButton('6')" />
+                </td>
+                <td>
+                    <input type="button" value="5" class="button"
+                        onclick="clickButton('5')" />
+
+                </td>
+                <td>
+                    <input type="button" value="4" class="button"
+                        onclick="clickButton('4')" />
+                </td>
+                <td>
+                <input type="button" value="-" class="button" onclick="clickButton('-')" />
+            </td>
+                </tr>
+                <tr>
+                <td>
+                    <input type="button" value="3" class="button"
+                        onclick="clickButton('3')" />
+                </td>
+                <td>
+                    <input type="button" value="2" class="button"
+                        onclick="clickButton('2')" />
+                </td>
+            <td>
+                <input type="button" value="1" class="button" onclick="clickButton('1')" />
+            </td>
+             <td>
+                <input type="button" value="+" class="button" onclick="clickButton('+')" />
+            </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="button" value="+/-" class="button"
+                        onclick="document.getElementById('result').value *=-1" />
+                </td>
+            <td>
+                <input type="button" value="0" class="button" onclick="document.getElementById('result').value +='0'" />
+            </td>
+            <td>
+                <input type="button" value="." class="button" onclick="clickButton('.')" />
+            </td>
+                <td>
+                    <input type="button" value="=" class="button" onclick="Calculate()" />
+                </td>
+            </tr>
+        </table>
+    </center>
+</body>
+<script>
+    function backFunction(value) {
+        document.getElementById("result").value = document.getElementById("result").value.slice(0, -1);
+    }
+    function clickButton(value) {
+        
+        document.getElementById("result").value += value;
+
+
+
+
+    }
+
+    function Calculate(value) {
+        document.getElementById("result").value = eval(document.getElementById("result").value);
+
+    }
+    function addPlus() {
+        var result = document.getElementById('result');
+        var val = result.value;
+        // Only add '+' if last character is not '+'
+        if (val.slice(-1) !== '+') {
+            result.value += '+';
+        }
+
+        // function addSubtract(){
+        //     var result=document.getElementById('result');
+        //     var val=result.value;
+        //     if(val.slice(-1) !=='-'){
+        //         result.value += '-';
+        //     }
+        // }
+        // function addMultiply(){
+        //     var result=document.getElementById('result');
+        //     var val=result.value;
+        //     if(val.slice(-1) !== '*'){
+        //         result.value += "*";
+        //     }
+        // }
+        // function addDivide(){
+        //     var result=document.getElementById('result');
+        //     var val=result.value;
+        //     if(val.slice(-1) !== '/'){
+        //         result.value += "/";
+        //     }
+        // }
+        // function addPercentage(){
+        //     var result=document.getElementById('result');
+        //     var val=result.value;
+        //     if(val.slice(-1)!== '%'){
+        //         result.value +='%';
+        //     }
+        // }
+    }
+</script>
+
+</html>

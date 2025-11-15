@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function greet(firstName,LastName){
+        //   alert("Hello " + firstName + " " + LastName);
+        // }
+        // greet("steve","jobs");
+        // greet("bill","gates");
+        // greet("BILLS");
+        // function getNumber(){
+        //     return 10;
+        // };
+        // let  result = getNumber();
+        // console.log(result);
+    /*    function sum(num1,num2){
+            return num1 + num2;
+        };
+        let result = sum(10,20);
+*/
+         function createMultiplier(factor){
+            return function(num){
+                return num * factor;
+            };
+         };
+         let double = createMultiplier(2);
+         let triple = createMultiplier(3);
+         console.log(double(5));
+         console.log(triple(5));
+      
+    </script>
+</body>
+</html>
